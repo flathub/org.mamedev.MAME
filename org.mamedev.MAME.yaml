@@ -5,7 +5,9 @@ sdk: org.kde.Sdk
 command: mame
 separate-locales: false
 finish-args:
-  - --device=all
+  - --device=dri
+  - --device=input
+  - --device-if=all:!has-input-device
   - --persist=.mame
   - --filesystem=home
   - --filesystem=host:ro
